@@ -1,0 +1,5 @@
+2025-12-23 22:22:44,944 - INFO - Opening file: transactions.csv
+2025-12-23 22:22:44,944 - INFO - Closing file: transactions.csv
+2025-12-23 22:22:44,944 - INFO - Opening file: transactions.csv
+2025-12-23 22:22:44,967 - ERROR - Invalid record: id,type,amount,balance
+2025-12-23 22:22:44,967 - INFO - Closing file: transactions.csv
